@@ -8,14 +8,12 @@ import { translations } from "../../i18n";
 import { DeleteWallet } from "./DeleteWallet";
 
 describe("DeleteWallet", () => {
-	beforeEach(() => {
-		jest.spyOn(console, "error").mockImplementation(() => null);
-	});
+	const onDelete = jest.fn();
 
 	it("should not render if not open", () => {
 		const { asFragment, getByTestId } = render(
 			<I18nextProvider i18n={i18n}>
-				<DeleteWallet isOpen={false} onDelete={() => void 0} />
+				<DeleteWallet isOpen={false} onDelete={onDelete} />
 			</I18nextProvider>,
 		);
 
@@ -26,7 +24,7 @@ describe("DeleteWallet", () => {
 	it("should render a modal", () => {
 		const { asFragment, getByTestId } = render(
 			<I18nextProvider i18n={i18n}>
-				<DeleteWallet isOpen={true} onDelete={() => void 0} />
+				<DeleteWallet isOpen={true} onDelete={onDelete} />
 			</I18nextProvider>,
 		);
 

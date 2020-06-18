@@ -52,10 +52,10 @@ exports[`DeleteWallet should render a modal 1`] = `
           Do you really want to remove your wallet? Before deleting, make sure that you have the passphrase for this wallet.
         </div>
         <div
-          class="flex justify-end mt-8"
+          class="flex justify-end mt-8 space-x-2"
         >
           <button
-            class="sc-AxjAm gSuvFI mr-2"
+            class="sc-AxjAm gSuvFI"
             color="primary"
             type="button"
           >
