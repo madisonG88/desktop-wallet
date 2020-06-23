@@ -112,7 +112,7 @@ export const FeaturedPlugins = (props: FeaturedPluginsProps) => {
 							<td className="py-10">v {rowData.version}</td>
 
 							<td className="w-16">
-								<Button variant="plain">Install</Button>
+								<Button variant="plain">{t("COMMON.INSTALL")}</Button>
 							</td>
 						</tr>
 					)}
